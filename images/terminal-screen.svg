@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="SMART-D / SMART PC terminal screen with sports betting markets, odds and a bet slip">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1C22"/>
+      <stop offset="1" stop-color="#0E0D11"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E11D48"/>
+      <stop offset="1" stop-color="#990D23"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#27242C"/>
+      <stop offset="1" stop-color="#18161C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer bezel -->
+  <rect x="8" y="8" width="704" height="444" rx="28" fill="url(#bg)" stroke="#38343E" stroke-width="3"/>
+  <rect x="24" y="24" width="672" height="412" rx="18" fill="#121015"/>
+
+  <!-- Top bar -->
+  <rect x="24" y="24" width="672" height="56" rx="18" fill="#1A171E"/>
+  <rect x="24" y="62" width="672" height="18" fill="#1A171E"/>
+  <rect x="44" y="38" width="28" height="28" rx="8" fill="url(#crimson)"/>
+  <rect x="51" y="45" width="14" height="10" rx="2" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M55 59h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="84" y="57" fill="#fff" font-size="15" font-weight="800" letter-spacing=".5">SMART-D / SMART PC</text>
+
+  <!-- Category pills -->
+  <rect x="290" y="39" width="84" height="26" rx="13" fill="url(#crimson)"/>
+  <text x="332" y="56" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">FOOTBALL</text>
+  <rect x="384" y="39" width="84" height="26" rx="13" fill="#26232B"/>
+  <text x="426" y="56" fill="#CBD5E1" font-size="11" font-weight="700" text-anchor="middle">LIVE</text>
+  <rect x="478" y="39" width="84" height="26" rx="13" fill="#26232B"/>
+  <text x="520" y="56" fill="#CBD5E1" font-size="11" font-weight="700" text-anchor="middle">RACING</text>
+  <rect x="572" y="39" width="104" height="26" rx="13" fill="#26232B"/>
+  <text x="624" y="56" fill="#FB7185" font-size="11" font-weight="700" text-anchor="middle">SELF-SERVICE</text>
+
+  <!-- Left: Markets & Odds -->
+  <text x="44" y="108" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2">AVAILABLE MARKETS &amp; ODDS</text>
+
+  <!-- Match Row 1 -->
+  <rect x="44" y="122" width="406" height="86" rx="14" fill="url(#panel)" stroke="#2E2A34"/>
+  <text x="62" y="146" fill="#FB7185" font-size="10" font-weight="700">PREMIER LEAGUE • LIVE 64'</text>
+  <text x="62" y="168" fill="#fff" font-size="14" font-weight="700">Windhoek FC vs Coastal United</text>
+  <rect x="62" y="180" width="92" height="18" rx="6" fill="#121015"/>
+  <text x="108" y="193" fill="#CBD5E1" font-size="10" font-weight="700" text-anchor="middle">1  •  1.85</text>
+  <rect x="164" y="180" width="92" height="18" rx="6" fill="#121015"/>
+  <text x="210" y="193" fill="#CBD5E1" font-size="10" font-weight="700" text-anchor="middle">X  •  3.40</text>
+  <rect x="266" y="180" width="92" height="18" rx="6" fill="url(#crimson)"/>
+  <text x="312" y="193" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">2  •  4.10</text>
+
+  <!-- Match Row 2 -->
+  <rect x="44" y="220" width="406" height="86" rx="14" fill="url(#panel)" stroke="#2E2A34"/>
+  <text x="62" y="244" fill="#94A3B8" font-size="10" font-weight="700">CHAMPIONS CUP • TODAY 19:30</text>
+  <text x="62" y="266" fill="#fff" font-size="14" font-weight="700">Capital Stars vs Northern Rovers</text>
+  <rect x="62" y="278" width="92" height="18" rx="6" fill="url(#crimson)"/>
+  <text x="108" y="291" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">1  •  2.10</text>
+  <rect x="164" y="278" width="92" height="18" rx="6" fill="#121015"/>
+  <text x="210" y="291" fill="#CBD5E1" font-size="10" font-weight="700" text-anchor="middle">X  •  3.25</text>
+  <rect x="266" y="278" width="92" height="18" rx="6" fill="#121015"/>
+  <text x="312" y="291" fill="#CBD5E1" font-size="10" font-weight="700" text-anchor="middle">2  •  3.50</text>
+
+  <!-- Match Row 3 -->
+  <rect x="44" y="318" width="406" height="86" rx="14" fill="url(#panel)" stroke="#2E2A34"/>
+  <text x="62" y="342" fill="#94A3B8" font-size="10" font-weight="700">RUGBY SERIES • TODAY 21:00</text>
+  <text x="62" y="364" fill="#fff" font-size="14" font-weight="700">Desert Eagles vs Harbour Lions</text>
+  <rect x="62" y="376" width="128" height="18" rx="6" fill="#121015"/>
+  <text x="126" y="389" fill="#CBD5E1" font-size="10" font-weight="700" text-anchor="middle">HOME  •  1.72</text>
+  <rect x="200" y="376" width="128" height="18" rx="6" fill="#121015"/>
+  <text x="264" y="389" fill="#CBD5E1" font-size="10" font-weight="700" text-anchor="middle">AWAY  •  2.15</text>
+
+  <!-- Right: Bet Slip -->
+  <rect x="470" y="96" width="206" height="318" rx="16" fill="#FFF5F6" stroke="#FECDD3"/>
+  <rect x="470" y="96" width="206" height="46" rx="16" fill="url(#crimson)"/>
+  <rect x="470" y="124" width="206" height="18" fill="url(#crimson)"/>
+  <text x="488" y="124" fill="#fff" font-size="13" font-weight="800">BET SLIP</text>
+  <rect x="626" y="109" width="34" height="20" rx="10" fill="#fff"/>
+  <text x="643" y="123" fill="#C8102E" font-size="11" font-weight="800" text-anchor="middle">2</text>
+
+  <!-- Slip item 1 -->
+  <rect x="484" y="156" width="178" height="58" rx="10" fill="#fff" stroke="#FECDD3"/>
+  <text x="496" y="175" fill="#0F172A" font-size="11" font-weight="700">Coastal United (2)</text>
+  <text x="496" y="191" fill="#64748B" font-size="10">Windhoek FC vs Coastal</text>
+  <text x="650" y="182" fill="#C8102E" font-size="12" font-weight="800" text-anchor="end">4.10</text>
+
+  <!-- Slip item 2 -->
+  <rect x="484" y="224" width="178" height="58" rx="10" fill="#fff" stroke="#FECDD3"/>
+  <text x="496" y="243" fill="#0F172A" font-size="11" font-weight="700">Capital Stars (1)</text>
+  <text x="496" y="259" fill="#64748B" font-size="10">Capital vs Northern</text>
+  <text x="650" y="250" fill="#C8102E" font-size="12" font-weight="800" text-anchor="end">2.10</text>
+
+  <!-- Total odds & CTA -->
+  <line x1="484" y1="298" x2="662" y2="298" stroke="#FECDD3"/>
+  <text x="486" y="320" fill="#475569" font-size="11" font-weight="700">Total Odds</text>
+  <text x="660" y="320" fill="#0F172A" font-size="13" font-weight="800" text-anchor="end">8.61</text>
+
+  <rect x="484" y="340" width="178" height="44" rx="22" fill="url(#crimson)"/>
+  <text x="573" y="367" fill="#fff" font-size="13" font-weight="800" text-anchor="middle">PLACE BET</text>
+</svg>
